@@ -47,3 +47,9 @@
   --container-max: 1200px;
   --gutter: clamp(1.25rem, 8.333vw, 7.5rem);
 }
+
+@media (max-width: 480px) {
+  :root {
+    --gutter: 1rem;
+  }
+}

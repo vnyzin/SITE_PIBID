@@ -21,3 +21,19 @@
   font-size: 1.125rem;
   line-height: 1.35;
 }
+
+@media (max-width: 720px) {
+  .hero { padding-block: 1.75rem 2rem; }
+
+  .hero__title {
+    margin-top: 0.85rem;
+    font-size: clamp(1.5rem, 6.8vw, 2rem);
+    line-height: 1.25;
+  }
+
+  .hero__text {
+    margin-top: 0.85rem;
+    font-size: 0.975rem;
+    line-height: 1.5;
+  }
+}

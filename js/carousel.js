@@ -126,5 +126,17 @@
     setActive(0);
   }
 
-  document.querySelectorAll('[data-carousel]').forEach(initCarousel);
+  /* Inicializa quando os slides já existem (HTML estático) ou
+     quando render.js terminar de criar os slides (dinâmico). */
+  function boot() {
+    document.querySelectorAll('[data-carousel]').forEach(initCarousel);
+  }
+
+  // Tenta inicializar agora (se já houver slides no DOM)
+  const hasSlides = document.querySelector('[data-slide]');
+  if (hasSlides) {
+    boot();
+  }
+  // Escuta o evento disparado por render.js quando os dados são carregados
+  document.addEventListener('dados-carregados', boot);
 })();
