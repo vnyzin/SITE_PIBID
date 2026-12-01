@@ -1,0 +1,149 @@
+{
+  "site": {
+    "titulo": "PIBID Matemática e Computação • Universidade de Pernambuco",
+    "descricao": "Trabalhos desenvolvidos no PIBID de Matemática e Computação da Universidade de Pernambuco, em parceria com escolas públicas."
+  },
+  "header": {
+    "logos": [
+      {
+        "src": "assets/img/logo-upe.png",
+        "alt": "Universidade de Pernambuco",
+        "classe": "upe"
+      },
+      {
+        "src": "assets/img/logo-pibid.png",
+        "alt": "PIBID – Programa Institucional de Bolsa de Iniciação à Docência",
+        "classe": "pibid"
+      },
+      {
+        "src": "assets/img/logo-capes.png",
+        "alt": "CAPES",
+        "classe": "capes"
+      }
+    ]
+  },
+  "hero": {
+    "eyebrow": "Ensino, partilha e descoberta",
+    "titulo": [
+      "Matemática e computação",
+      "que conectam saberes."
+    ],
+    "texto": "Conheça os trabalhos desenvolvidos no PIBID e os encontros entre a universidade e a escola pública, em quatro grupos de atividades."
+  },
+  "carrossel": {
+    "eyebrow": "Explore os trabalhos",
+    "titulo": "Quatro grupos, muitas descobertas.",
+    "grupos": [
+      {
+        "label": "Grupo 1",
+        "titulo": "Título da atividade",
+        "escola": "Nome da escola",
+        "descricao": "Apresente aqui a atividade desenvolvida pelo grupo: a proposta, os conteúdos de matemática e computação trabalhados e como foi a participação dos estudantes.",
+        "nota": "Um espaço para compartilhar experiências, aprendizados e descobertas em sala de aula.",
+        "fotos": [
+          {
+            "src": "",
+            "alt": "Insira a foto principal da atividade"
+          },
+          {
+            "src": "",
+            "alt": "Insira uma foto da atividade"
+          },
+          {
+            "src": "",
+            "alt": "Insira uma foto da atividade"
+          }
+        ],
+        "legendaGaleria": "Galeria reservada para os registros de cada grupo."
+      },
+      {
+        "label": "Grupo 2",
+        "titulo": "Título da atividade",
+        "escola": "Nome da escola",
+        "descricao": "Apresente aqui a atividade desenvolvida pelo grupo: a proposta, os conteúdos de matemática e computação trabalhados e como foi a participação dos estudantes.",
+        "nota": "Um espaço para compartilhar experiências, aprendizados e descobertas em sala de aula.",
+        "fotos": [
+          {
+            "src": "",
+            "alt": "Insira a foto principal da atividade"
+          },
+          {
+            "src": "",
+            "alt": "Insira uma foto da atividade"
+          },
+          {
+            "src": "",
+            "alt": "Insira uma foto da atividade"
+          }
+        ],
+        "legendaGaleria": "Galeria reservada para os registros de cada grupo."
+      },
+      {
+        "label": "Grupo 3",
+        "titulo": "Título da atividade",
+        "escola": "Nome da escola",
+        "descricao": "Apresente aqui a atividade desenvolvida pelo grupo: a proposta, os conteúdos de matemática e computação trabalhados e como foi a participação dos estudantes.",
+        "nota": "Um espaço para compartilhar experiências, aprendizados e descobertas em sala de aula.",
+        "fotos": [
+          {
+            "src": "",
+            "alt": "Insira a foto principal da atividade"
+          },
+          {
+            "src": "",
+            "alt": "Insira uma foto da atividade"
+          },
+          {
+            "src": "",
+            "alt": "Insira uma foto da atividade"
+          }
+        ],
+        "legendaGaleria": "Galeria reservada para os registros de cada grupo."
+      },
+      {
+        "label": "Grupo 4",
+        "titulo": "Título da atividade",
+        "escola": "Nome da escola",
+        "descricao": "Apresente aqui a atividade desenvolvida pelo grupo: a proposta, os conteúdos de matemática e computação trabalhados e como foi a participação dos estudantes.",
+        "nota": "Um espaço para compartilhar experiências, aprendizados e descobertas em sala de aula.",
+        "fotos": [
+          {
+            "src": "",
+            "alt": "Insira a foto principal da atividade"
+          },
+          {
+            "src": "",
+            "alt": "Insira uma foto da atividade"
+          },
+          {
+            "src": "",
+            "alt": "Insira uma foto da atividade"
+          }
+        ],
+        "legendaGaleria": "Galeria reservada para os registros de cada grupo."
+      }
+    ]
+  },
+  "footer": {
+    "nome": "PIBID",
+    "curso": "Matemática e Computação",
+    "universidade": "Universidade de Pernambuco",
+    "programa": "Programa Institucional de Bolsa de Iniciação à Docência",
+    "desenvolvidoPor": {
+      "mostrar": false,
+      "titulo": "Site desenvolvido por",
+      "membros": [
+        {
+          "nome": "Seu Nome",
+          "papel": "Desenvolvedor",
+          "link": ""
+        },
+        {
+          "nome": "Outro Membro",
+          "papel": "Designer",
+          "link": ""
+        }
+      ]
+    }
+  }
+}

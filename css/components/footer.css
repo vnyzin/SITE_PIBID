@@ -1,6 +1,6 @@
-/* footer.css — rodapé institucional */
+/* footer.css — rodapé institucional + créditos dos desenvolvedores */
 .site-footer {
-  padding-block: 2.4rem 3rem;
+  padding-block: 2.4rem 2rem;
   background: var(--color-navy-900);
   color: var(--color-white);
 }
@@ -38,6 +38,63 @@
   font-size: 0.75rem;
 }
 
+/* ---------- Seção "Desenvolvido por" ---------- */
+.site-footer__credits {
+  width: 100%;
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.site-footer__credits-title {
+  font-size: 0.6875rem;
+  font-weight: var(--weight-semibold);
+  letter-spacing: 0.109em;
+  text-transform: uppercase;
+  color: var(--color-footer-text);
+  margin-bottom: 0.75rem;
+}
+
+.site-footer__credits-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.site-footer__credit {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.site-footer__credit-link {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  text-decoration: none;
+  color: inherit;
+  transition: opacity 0.2s ease;
+}
+
+.site-footer__credit-link:hover { opacity: 0.8; }
+
+.site-footer__credit-name {
+  font-size: 0.9375rem;
+  font-weight: var(--weight-medium);
+}
+
+.site-footer__credit-role {
+  font-size: 0.75rem;
+  color: var(--color-footer-text);
+}
+
 @media (max-width: 720px) {
+  .site-footer { padding-block: 1.75rem 1.5rem; }
+  .site-footer__inner { flex-direction: column; gap: 1rem; }
   .site-footer__institution { text-align: left; }
+  .site-footer__credits { margin-top: 0.5rem; padding-top: 1.25rem; }
+  .site-footer__credits-list { gap: 0.75rem 1.25rem; }
 }
